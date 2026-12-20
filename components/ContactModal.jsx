@@ -56,7 +56,7 @@ export default function ContactModal() {
               </svg>
             </button>
 
-            <h2 className="text-3xl sm:text-4xl font-bold text-white mb-8">Send Us a message</h2>
+            <p className="text-3xl sm:text-4xl font-bold text-white mb-8">Send Us a message</p>
 
             <form className="space-y-6" onSubmit={(e) => { e.preventDefault(); setIsOpen(false); }}>
               {/* Full Name */}

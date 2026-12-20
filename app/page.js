@@ -12,24 +12,17 @@ import FadeIn from "../components/FadeIn";
 const SITE_URL = "https://abadvisorygroup.in";
 
 export const metadata = {
-  title: "AB Advisory Group | Global Transfer Pricing & Pre-IPO Advisory",
+  title: {
+    absolute: "AB Advisory Group | Global Transfer Pricing & Pre-IPO Advisory",
+  },
   description:
-    "Partner-led Global Transfer Pricing documentation, compliance, APA support and Pre-IPO readiness for businesses across Singapore, UAE, EU, UK, India and global markets. White-label TP delivery for CA firms.",
+    "Partner-led Global Transfer Pricing and Pre-IPO advisory across Singapore, UAE, EU, UK, and India—direct or white-label for CA firms.",
   keywords: [
-    "transfer pricing advisory Singapore",
-    "transfer pricing advisory UAE",
-    "transfer pricing advisory EU",
-    "transfer pricing advisory UK",
-    "transfer pricing advisory India",
-    "global transfer pricing documentation",
-    "white label transfer pricing CA firm",
-    "TP outsourcing Singapore UAE EU UK India",
-    "pre-IPO advisory Singapore UAE EU UK India",
-    "cross border tax advisory Singapore UAE EU UK India Global",
-    "international tax advisor Singapore UAE EU UK India",
-    "APA preparation Singapore UAE EU UK India",
-    "OECD local file generator",
-    "investor readiness advisory",
+    "AB Advisory Group",
+    "CA Abhiishhek Bhavsar",
+    "global transfer pricing and pre-IPO advisory",
+    "cross-border tax and structuring advisor",
+    "white label transfer pricing partner",
   ],
   alternates: {
     canonical: SITE_URL,
@@ -40,6 +33,14 @@ export const metadata = {
       "Partner-led TP documentation, compliance, APA and Pre-IPO readiness for Singapore, UAE, EU, UK, India and global markets. White-label delivery for CA & tax advisory firms.",
     url: SITE_URL,
     type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "AB Advisory Group — Global Transfer Pricing & Pre-IPO Advisory",
+      },
+    ],
   },
 };
 

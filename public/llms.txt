@@ -1,0 +1,35 @@
+# AB Advisory Group
+
+> Partner-led Global Transfer Pricing documentation, compliance, APA support, and Pre-IPO readiness advisory for multinational enterprises, growth companies, and CA/tax advisory firms across Singapore, UAE, EU, UK, India, and global markets.
+
+Founded by **CA Abhiishhek Bhavsar** (ex-Ernst & Young, ex-Nexdigm), ABAdvisory Group LLP operates from Ahmedabad, India with a global advisory desk.
+
+## Core Services
+- [Home](https://abadvisorygroup.in/): Overview of Global Transfer Pricing and Investment Banking Advisory capabilities.
+- [Global Transfer Pricing](https://abadvisorygroup.in/global-transfer-pricing): OECD Local File, Master File, CbCR, benchmarking studies, Pillar Two (BEPS 2.0) impact analysis, APA support, TP litigation strategy, and white-label TP delivery for CA firms.
+- [Investment Banking Advisory](https://abadvisorygroup.in/investment-banking): Pre-IPO readiness assessment, FEMA & cross-border corporate structuring, M&A deal support, fundraising & investor introductions (Seed to Pre-IPO / PIPE).
+
+## Free Transfer Pricing & Workflow Tools
+- [Insights & Free TP Tools Hub](https://abadvisorygroup.in/ai-tools): Overview of in-house AI and transfer pricing tools plus YouTube Knowledge Bank (`/theLearningCA`).
+- [OECD Local File Generator](https://abadvisorygroup.in/ai-tools/local-file-generator): Free browser-based OECD-compliant Local Transfer Pricing File generator.
+- [Master File Preparation Tool](https://abadvisorygroup.in/ai-tools/master-file-generator): Free OECD Action 13 Master File preparation tool.
+- [Benchmarking Range Calculator](https://abadvisorygroup.in/ai-tools/benchmarking-calculator): Arm's-length interquartile range calculator for TP studies.
+- [TP Position Tool](https://abadvisorygroup.in/ai-tools/position-tool): Transfer pricing risk position and policy alignment evaluator.
+- [PDF Redaction Tool](https://abadvisorygroup.in/ai-tools/pdf-redaction): Client-side confidential PDF redaction with compression.
+- [PDF Compressor Tool](https://abadvisorygroup.in/ai-tools/pdf-compressor): Quick PDF compression for tax portal filings.
+
+## Blog & Regulatory Briefings
+- [Blog Index](https://abadvisorygroup.in/blog): Partner-led articles on UAE Corporate Tax TP, OECD Pillar Two, Pre-IPO governance, Singapore IRAS guidelines, White-Label TP, and APAs.
+- [UAE Corporate Tax & Transfer Pricing Guide](https://abadvisorygroup.in/blog/uae-corporate-tax-transfer-pricing-documentation-guide)
+- [OECD Pillar Two (BEPS 2.0) & Transfer Pricing](https://abadvisorygroup.in/blog/oecd-pillar-two-beps-impact-cross-border-groups)
+- [Pre-IPO Financial Governance & TP Readiness](https://abadvisorygroup.in/blog/pre-ipo-financial-governance-transfer-pricing-readiness)
+- [Singapore IRAS TP Guidelines & GCC Hubs](https://abadvisorygroup.in/blog/singapore-iras-transfer-pricing-guidelines-gcc-hubs)
+- [White-Label Transfer Pricing for CA Firms](https://abadvisorygroup.in/blog/white-label-transfer-pricing-delivery-for-ca-firms)
+- [Advance Pricing Agreements (APA) Guide](https://abadvisorygroup.in/blog/advance-pricing-agreements-apa-when-it-makes-sense)
+
+## Contact
+- [Contact Us](https://abadvisorygroup.in/contact): Book a call, submit an enquiry, or view FAQs.
+- Email: abhiishhek@abadvisorygroup.in
+- Phone / WhatsApp: +91 97730 37381
+- Office: 407, Fourth Floor, Nobles Trade Center, Bhuyangdev, Memnagar, Ahmedabad, Gujarat 380052, India
+- LinkedIn: https://www.linkedin.com/in/abhiishhek-bhavsar/

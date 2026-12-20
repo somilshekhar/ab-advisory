@@ -26,7 +26,7 @@ export default function EngagementModels() {
               White label execution
             </h3>
             <p className="text-[15px] text-gray-800 leading-relaxed">
-              we work entirely under your firm's brand. Deliverables carry your letterhead - your client never know we exist.
+              we work entirely under your firm&apos;s brand. Deliverables carry your letterhead - your client never know we exist.
             </p>
           </div>
 

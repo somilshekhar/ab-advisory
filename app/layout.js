@@ -33,7 +33,7 @@ export const metadata = {
     apple: "/logo.png",
   },
   description:
-    "Partner-led Global Transfer Pricing documentation, compliance, APA support and Pre-IPO readiness advisory for businesses across Singapore, UAE, EU, UK, India and global markets. Founded by CA Abhiishhek Bhavsar (ex-EY, Nexdigm).",
+    "Partner-led Global Transfer Pricing documentation, APA support, and Pre-IPO readiness advisory across Singapore, UAE, EU, UK, India, and global markets.",
   keywords: [
     "transfer pricing advisory Singapore",
     "transfer pricing UAE",
@@ -191,7 +191,7 @@ const organizationSchema = {
 export default function RootLayout({ children }) {
   return (
     <html
-      lang="en-IN"
+      lang="en"
       className={`${geistSans.variable} ${geistMono.variable} ${playfair.variable} h-full antialiased`}
     >
       <head>

@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function OurInvestorNetwork() {
   const cards = [
     {
@@ -78,10 +80,12 @@ export default function OurInvestorNetwork() {
               
               {/* Background Image placed on the right */}
               <div className="absolute right-0 top-0 h-full w-2/3 pointer-events-none opacity-90 transition-transform duration-500 group-hover:scale-105 origin-right">
-                <img 
+                <Image 
                   src={card.image} 
                   alt="" 
-                  className="w-full h-full object-contain object-right"
+                  fill
+                  className="object-contain object-right"
+                  unoptimized
                 />
               </div>
 
@@ -107,7 +111,7 @@ export default function OurInvestorNetwork() {
           {/* Stat 1 */}
           <div className="flex items-center gap-4">
             <div className="w-12 h-12 rounded-full border border-gray-100 flex items-center justify-center shrink-0">
-              <img src="/handshakeicon.png" alt="Handshake" className="w-6 h-6 object-contain" />
+              <Image src="/handshakeicon.png" alt="Handshake" width={24} height={24} className="w-6 h-6 object-contain" unoptimized />
             </div>
             <div className="flex flex-col">
               <span className="text-lg font-bold text-[#111] leading-tight">6+</span>
@@ -120,7 +124,7 @@ export default function OurInvestorNetwork() {
           {/* Stat 2 */}
           <div className="flex items-center gap-4">
             <div className="w-12 h-12 rounded-full border border-gray-100 flex items-center justify-center shrink-0">
-              <img src="/earth icon.png" alt="End-to-End" className="w-6 h-6 object-contain" />
+              <Image src="/earth icon.png" alt="End-to-End" width={24} height={24} className="w-6 h-6 object-contain" unoptimized />
             </div>
             <div className="flex flex-col">
               <span className="text-lg font-bold text-[#111] leading-tight">End-to-End</span>

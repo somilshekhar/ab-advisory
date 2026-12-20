@@ -76,7 +76,7 @@ export default function Header() {
       </div>
 
       {/* Center - Desktop Nav (Menus) */}
-      <nav className="hidden lg:flex items-center justify-center space-x-12 text-brand-text-green text-[15px] font-normal tracking-wide flex-1">
+      <nav className="hidden lg:flex items-center justify-center space-x-8 xl:space-x-10 text-brand-text-green text-[15px] font-normal tracking-wide flex-1">
         <Link href="/" className={`relative pb-1 group ${pathname === '/' ? 'text-white' : 'text-brand-text-green hover:text-white transition-colors'}`}>
           Home
           <span className={`absolute left-0 bottom-0 h-[1.5px] bg-white transition-all duration-300 ${pathname === '/' ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
@@ -92,6 +92,10 @@ export default function Header() {
         <Link href="/ai-tools" className={`relative pb-1 group ${pathname === '/ai-tools' ? 'text-white' : 'text-brand-text-green hover:text-white transition-colors'}`}>
           Insights & Tools
           <span className={`absolute left-0 bottom-0 h-[1.5px] bg-white transition-all duration-300 ${pathname === '/ai-tools' ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
+        </Link>
+        <Link href="/blog" className={`relative pb-1 group ${pathname?.startsWith('/blog') ? 'text-white' : 'text-brand-text-green hover:text-white transition-colors'}`}>
+          Blog
+          <span className={`absolute left-0 bottom-0 h-[1.5px] bg-white transition-all duration-300 ${pathname?.startsWith('/blog') ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
         </Link>
         <Link href="/contact" className={`relative pb-1 group ${pathname === '/contact' ? 'text-white' : 'text-brand-text-green hover:text-white transition-colors'}`}>
           Contact
@@ -134,6 +138,7 @@ export default function Header() {
             <Link href="/global-transfer-pricing" onClick={() => setIsMobileMenuOpen(false)} className="text-brand-text-green hover:text-white text-[16px]">Global Transfer Pricing</Link>
             <Link href="/investment-banking" onClick={() => setIsMobileMenuOpen(false)} className="text-brand-text-green hover:text-white text-[16px]">Investment Banking</Link>
             <Link href="/ai-tools" onClick={() => setIsMobileMenuOpen(false)} className="text-brand-text-green hover:text-white text-[16px]">Insights & Tools</Link>
+            <Link href="/blog" onClick={() => setIsMobileMenuOpen(false)} className="text-brand-text-green hover:text-white text-[16px]">Blog</Link>
             <Link href="/contact" onClick={() => setIsMobileMenuOpen(false)} className="text-brand-text-green hover:text-white text-[16px]">Contact</Link>
           </motion.div>
         )}

@@ -42,7 +42,7 @@ export default function CapabilitiesSection() {
 
           {/* Illustration */}
           <div className="absolute -bottom-10 -right-10 w-[200px] h-[200px] md:w-[320px] md:h-[320px] pointer-events-none">
-            <Image src="/globe.png" alt="Globe" fill className="object-contain object-bottom right-0 opacity-90" unoptimized />
+            <Image src="/globe.png" alt="Global Transfer Pricing Advisory Illustration" fill className="object-contain object-bottom right-0 opacity-90" unoptimized />
           </div>
         </div>
 
@@ -77,7 +77,7 @@ export default function CapabilitiesSection() {
 
           {/* Illustration */}
           <div className="absolute bottom-0 -right-4 w-[180px] h-[180px] md:w-[260px] md:h-[260px] pointer-events-none">
-            <Image src="/money plant.png" alt="Money Plant" fill className="object-contain object-bottom right-0 opacity-90" unoptimized />
+            <Image src="/money plant.png" alt="Investment Banking Growth Advisory Illustration" fill className="object-contain object-bottom right-0 opacity-90" unoptimized />
           </div>
         </div>
 

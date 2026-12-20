@@ -10,7 +10,7 @@ export default function TheProblemWeSolve() {
         </h2>
         
         <p className="mt-6 text-[1.2rem] md:text-[1.3rem] text-gray-800 text-center max-w-[800px] font-medium">
-          Most firms don't want to build a full TP team - they just need a reliable one.
+          Most firms don&apos;t want to build a full TP team - they just need a reliable one.
         </p>
 
         {/* 3 Columns */}
@@ -84,7 +84,7 @@ export default function TheProblemWeSolve() {
               Limited In-house Capacity
             </h3>
             <p className="text-[15px] text-gray-700 max-w-[280px]">
-              Most firms don't want to build a full TP team
+              Most firms don&apos;t want to build a full TP team
             </p>
           </div>
 

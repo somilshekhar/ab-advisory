@@ -16,7 +16,7 @@ export default function KnowledgeBankSection() {
         
         {/* Title */}
         <h2 className="text-[1.8rem] md:text-[2.2rem] lg:text-[2.6rem] font-bold text-brand-primary mb-12 font-playfair leading-tight">
-          Knowledge Bank - Videos from Abhiishhek's Youtube Channel - <span className="text-red-600">/theLearningCA</span>
+          Knowledge Bank - Videos from Abhiishhek&apos;s Youtube Channel - <span className="text-red-600">/theLearningCA</span>
         </h2>
         
         {/* Videos Grid */}

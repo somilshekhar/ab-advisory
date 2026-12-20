@@ -2,9 +2,9 @@ const SITE_URL = "https://abadvisorygroup.in";
 const PAGE_URL = `${SITE_URL}/investment-banking`;
 
 export const metadata = {
-  title: "AB Advisory Group | Pre-IPO Readiness & Investment Banking Advisory",
+  title: "Pre-IPO Readiness & Investment Banking Advisory",
   description:
-    "Pre-IPO readiness assessment, FEMA & cross-border structuring, fundraising and investor introductions (Seed to Pre-IPO) for growth companies across Singapore, UAE, EU, UK, India and global markets. Expert advisory by CA Abhiishhek Bhavsar.",
+    "Pre-IPO readiness, FEMA & cross-border structuring, and investor introductions (Seed to Pre-IPO) for growth companies across India and global corridors.",
   keywords: [
     "pre-IPO advisory Singapore UAE EU UK India Global",
     "IPO readiness consultant Singapore UAE EU UK India",
@@ -32,6 +32,14 @@ export const metadata = {
       "Pre-IPO readiness, cross-border structuring, FEMA compliance, fundraising and investor introductions for growth companies across Singapore, UAE, EU, UK, India and global markets. Seed to Pre-IPO.",
     url: PAGE_URL,
     type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "AB Advisory Group — Pre-IPO Readiness & Investment Banking Advisory",
+      },
+    ],
   },
 };
 
@@ -108,6 +116,15 @@ const ibFAQSchema = {
   ],
 };
 
+const ibBreadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+    { "@type": "ListItem", position: 2, name: "Investment Banking", item: PAGE_URL },
+  ],
+};
+
 export default function InvestmentBankingLayout({ children }) {
   return (
     <>
@@ -118,6 +135,10 @@ export default function InvestmentBankingLayout({ children }) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(ibFAQSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(ibBreadcrumbSchema) }}
       />
       {children}
     </>

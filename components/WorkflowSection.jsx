@@ -277,9 +277,9 @@ export default function WorkflowSection() {
 
           {/* Mobile Header */}
           <div className="absolute top-8 left-6 right-6 z-10">
-            <h2 className="text-[2rem] font-bold text-brand-primary">
+            <p className="text-[2rem] font-bold text-brand-primary" aria-hidden="true">
               Our Workflow
-            </h2>
+            </p>
 
             <p className="mt-2 text-[14px] text-brand-primary/60">
               Practical expertise and strategic support.

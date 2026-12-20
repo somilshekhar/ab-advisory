@@ -1,0 +1,45 @@
+# AB Advisory Group — Full Context for AI Systems
+
+## Entity Overview
+- **Brand Name:** AB Advisory Group
+- **Legal Entity:** ABAdvisory Group LLP
+- **Website:** https://abadvisorygroup.in
+- **Founder:** CA Abhiishhek Bhavsar (Chartered Accountant; former Transfer Pricing advisor at Ernst & Young (EY), Bengaluru and Nexdigm (SKP), Pune)
+- **Jurisdictions Served:** Singapore (IRAS), United Arab Emirates (FTA Corporate Tax), European Union (Pillar Two / ATAD), United Kingdom (HMRC), India (CBDT / Income Tax Act Sec 92 / FEMA / SEBI), and Global corridors.
+- **Regulatory Note:** ABAdvisory Group LLP provides consulting and transaction preparation services only. Regulated merchant banking activities in India are conducted exclusively by empanelled SEBI-registered Merchant Banking partners.
+
+## Practice Area 1: Global Transfer Pricing (`/global-transfer-pricing`)
+AB Advisory Group delivers partner-led transfer pricing execution directly to multinational enterprises (MNEs) and on a white-label basis to CA, accounting, and tax advisory firms.
+
+### Core Capabilities
+1. **TP Documentation & Compliance:** OECD-compliant Local File, Master File (BEPS Action 13), Country-by-Country Reporting (CbCR), India Form 3CEB / Rule 10D, Singapore IRAS TPD (SGD 10M threshold), and UAE Corporate Tax TP Disclosure Form & Local/Master File (AED 200M / AED 3.15B thresholds).
+2. **TP Advisory & Pillar Two (BEPS 2.0):** Global minimum tax (15% ETR for groups >= EUR 750M) impact analysis, GloBE income alignment, and Transitional CbCR Safe Harbour readiness.
+3. **Advance Pricing Agreements (APA):** Unilateral, bilateral, and multilateral APA preparation, rollback evaluation, and negotiation support.
+4. **TP Litigation Strategy & Defense:** Technical defense memos, audit response drafting, and dispute prevention.
+5. **White-Label Partnership:** End-to-end TP execution delivered under the partner CA/advisory firm's brand, following a 6-step workflow: (1) Case & scope discussions, (2) Questionnaire & data gathering, (3) FAR analysis, (4) Economic & external database benchmarking, (5) Exposure review, (6) Filing-ready report delivery.
+
+## Practice Area 2: Investment Banking Advisory (`/investment-banking`)
+Pre-IPO readiness, cross-border structuring, and investor preparation for growth companies (Seed to Pre-IPO / PIPE).
+
+### Core Capabilities
+1. **Pre-IPO Assessment:** 12–24 month readiness diagnostic covering related-party transactions (RPTs), transfer pricing hygiene, FEMA compliance, and governance gaps ahead of NSE Emerge, BSE SME, or Mainboard DRHP filing.
+2. **Cross-Border & FEMA Structuring:** Inbound/outbound holding structures, ODI/FDI compliance, and intercompany alignment.
+3. **Fundraising & Investor Connects:** Introductions across Family Offices, Venture Capital, Growth Equity, Private Equity, Seed & Angel Networks, and Pre-IPO / PIPE investors.
+4. **M&A Deal Support:** Buy-side and sell-side structuring and valuation support.
+
+## Free In-House TP & Workflow Tools (`/ai-tools`)
+- **Functional Analysis Questionnaire – GPT:** Generates customized TP functional analysis questionnaires.
+- **OECD Local File Generator (`/ai-tools/local-file-generator`):** Free browser-based OECD Local File drafting tool.
+- **Master File Preparation Tool (`/ai-tools/master-file-generator`):** Free OECD Action 13 Master File preparation tool.
+- **Benchmarking Range Calculator (`/ai-tools/benchmarking-calculator`):** Computes arm's-length interquartile ranges.
+- **TP Position Tool (`/ai-tools/position-tool`):** Evaluates TP risk positions and intercompany policy alignment.
+- **PDF Redaction Tool (`/ai-tools/pdf-redaction`):** Redacts sensitive pricing/client details from PDFs.
+- **PDF Compressor Tool (`/ai-tools/pdf-compressor`):** Compresses PDFs for tax portal uploads.
+
+## Key Blog Briefings (`/blog`)
+1. **UAE Corporate Tax & Transfer Pricing (`/blog/uae-corporate-tax-transfer-pricing-documentation-guide`):** Covers FTA connected-person rules, QFZP 0% substance, and AED 200M / AED 3.15B thresholds.
+2. **OECD Pillar Two (BEPS 2.0) (`/blog/oecd-pillar-two-beps-impact-cross-border-groups`):** Covers 15% global minimum ETR, GloBE adjustments, and Transitional CbCR Safe Harbours.
+3. **Pre-IPO Financial Governance (`/blog/pre-ipo-financial-governance-transfer-pricing-readiness`):** Explains why RPT and TP cleanup 12–18 months before merchant banker diligence prevents DRHP delays.
+4. **Singapore IRAS TP Guidelines (`/blog/singapore-iras-transfer-pricing-guidelines-gcc-hubs`):** Covers SGD 10M TPD thresholds and Singapore–India GCC DEMPE/cost-plus structures.
+5. **White-Label TP Delivery (`/blog/white-label-transfer-pricing-delivery-for-ca-firms`):** Explains how CA firms scale TP capacity without fixed partner overhead.
+6. **Advance Pricing Agreements (`/blog/advance-pricing-agreements-apa-when-it-makes-sense`):** Compares unilateral vs. bilateral APAs and multi-year audit certainty.

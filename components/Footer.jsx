@@ -55,6 +55,9 @@ export default function Footer() {
               <li><a href="https://wa.me/919773037381" target="_blank" rel="noopener noreferrer" className="text-white/95 hover:text-white transition-colors text-[14px] md:text-[15px] font-medium">+91 97730 37381</a></li>
               <li><button onClick={() => window.dispatchEvent(new Event('openContactModal'))} className="text-white/95 hover:text-white transition-colors text-[14px] md:text-[15px] font-medium cursor-pointer">Book a Call</button></li>
               <li><a href="https://linkedin.com/in/abhiishhek-bhavsar" target="_blank" rel="noopener noreferrer" className="text-white/95 hover:text-white transition-colors text-[14px] md:text-[15px] font-medium">LinkedIn</a></li>
+              <li><Link href="/ai-tools" className="text-white/95 hover:text-white transition-colors text-[14px] md:text-[15px] font-medium">Insights &amp; Free TP Tools</Link></li>
+              <li><Link href="/blog" className="text-white/95 hover:text-white transition-colors text-[14px] md:text-[15px] font-medium">Blog</Link></li>
+              <li><Link href="/contact" className="text-white/95 hover:text-white transition-colors text-[14px] md:text-[15px] font-medium">Contact</Link></li>
             </ul>
           </div>
         </div>

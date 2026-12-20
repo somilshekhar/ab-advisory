@@ -4,15 +4,15 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const faqs = [
   {
-    question: "What happens after i submit the form?",
+    question: "What happens after I submit the form?",
     answer: "A partner reviews your note and contacts you within one business day to scope the conversation with no obligation."
   },
   {
-    question: "Do you take smaller or one off engagements",
+    question: "Do you take smaller or one-off engagements?",
     answer: "Yes, we handle select one-off advisory and structuring mandates depending on the complexity of the matter and partner availability."
   },
   {
-    question: "Can we talk before i share detailed documents",
+    question: "Can we talk before I share detailed documents?",
     answer: "Absolutely. We are happy to have an initial high-level discussion and can sign a Non-Disclosure Agreement (NDA) before any sensitive information is shared."
   },
   {

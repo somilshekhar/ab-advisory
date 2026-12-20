@@ -13,9 +13,9 @@ const SITE_URL = "https://abadvisorygroup.in";
 const PAGE_URL = `${SITE_URL}/global-transfer-pricing`;
 
 export const metadata = {
-  title: "AB Advisory Group | Global Transfer Pricing Advisory & Compliance",
+  title: "Global Transfer Pricing Advisory & Compliance",
   description:
-    "Partner-led Global Transfer Pricing documentation, benchmarking, APA support, Pillar Two impact analysis and litigation strategy across Singapore, UAE, EU, UK, India and global markets. White-label TP delivery for CA & tax advisory firms.",
+    "Partner-led TP documentation, benchmarking, Pillar Two, APA support, and white-label delivery across Singapore, UAE, EU, UK, and India.",
   keywords: [
     "transfer pricing advisory Singapore",
     "transfer pricing compliance UAE",
@@ -49,6 +49,14 @@ export const metadata = {
       "Partner-led TP documentation, benchmarking, APA support and white-label delivery for Singapore, UAE, EU, UK, India and global markets. Partner-led execution.",
     url: PAGE_URL,
     type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "AB Advisory Group — Global Transfer Pricing Advisory & Compliance",
+      },
+    ],
   },
 };
 
@@ -152,6 +160,61 @@ const gtpFAQSchema = {
   ],
 };
 
+const gtpHowToSchema = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  name: "How AB Advisory Group Delivers Global Transfer Pricing Documentation",
+  description:
+    "Our 6-step partner-led workflow for delivering OECD-compliant transfer pricing documentation and benchmarking.",
+  step: [
+    {
+      "@type": "HowToStep",
+      position: 1,
+      name: "Understanding the Case & scope discussions",
+      text: "Aligning on client background, requirements, scope and timelines upfront.",
+    },
+    {
+      "@type": "HowToStep",
+      position: 2,
+      name: "Sharing Questionnaire and Gathering Client Data",
+      text: "Sharing a structured questionnaire and collecting financials and agreements.",
+    },
+    {
+      "@type": "HowToStep",
+      position: 3,
+      name: "Functions, Assets and Risks (FAR) Analysis",
+      text: "Documenting functions performed, assets used and risks borne.",
+    },
+    {
+      "@type": "HowToStep",
+      position: 4,
+      name: "Economic Analysis including external database benchmarking",
+      text: "Database search, comparable selection and arm's length range determination.",
+    },
+    {
+      "@type": "HowToStep",
+      position: 5,
+      name: "Discussions on exposures",
+      text: "Discussing draft findings and potential tax exposures before finalisation.",
+    },
+    {
+      "@type": "HowToStep",
+      position: 6,
+      name: "Finalising Documentation and Delivering Filing-Ready Reports/Memo",
+      text: "Issuing the final report or memo under your brand.",
+    },
+  ],
+};
+
+const gtpBreadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+    { "@type": "ListItem", position: 2, name: "Global Transfer Pricing", item: PAGE_URL },
+  ],
+};
+
 export default function GlobalTransferPricing() {
   return (
     <main className="flex flex-col w-full relative bg-white min-h-screen">
@@ -162,6 +225,14 @@ export default function GlobalTransferPricing() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(gtpFAQSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(gtpHowToSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(gtpBreadcrumbSchema) }}
       />
       <Header />
       <FadeIn delay={0.1} className="w-full flex-1 flex flex-col">

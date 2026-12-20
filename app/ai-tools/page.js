@@ -10,9 +10,9 @@ const SITE_URL = "https://abadvisorygroup.in";
 const PAGE_URL = `${SITE_URL}/ai-tools`;
 
 export const metadata = {
-  title: "AB Advisory Group | Free Transfer Pricing Tools & AI Knowledge Bank",
+  title: "Free Transfer Pricing Tools & AI Knowledge Bank",
   description:
-    "Free AI-powered transfer pricing tools: OECD Local File generator, benchmarking range calculator, master file preparation tool, TP position tool, and functional analysis GPT. Built for CA firms, tax advisors and MNCs across Singapore, UAE, EU, UK, India and global markets.",
+    "Free AI transfer pricing tools: OECD Local File generator, Master File tool, benchmarking calculator, and TP position tool for CA firms & MNCs.",
   keywords: [
     "free transfer pricing tools",
     "OECD local file generator free",
@@ -36,6 +36,14 @@ export const metadata = {
       "Free AI-powered TP tools: OECD Local File generator, benchmarking calculator, master file tool and more. Built for CA firms, tax advisors and MNCs across Singapore, UAE, EU, UK, India and global markets.",
     url: PAGE_URL,
     type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "AB Advisory Group — Free Transfer Pricing Tools & AI Knowledge Bank",
+      },
+    ],
   },
 };
 
@@ -99,12 +107,25 @@ const toolsSchema = {
 
 
 
+const toolsBreadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+    { "@type": "ListItem", position: 2, name: "Insights & Tools", item: PAGE_URL },
+  ],
+};
+
 export default function AIToolsPage() {
   return (
     <main className="flex flex-col w-full relative bg-white min-h-screen">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(toolsSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(toolsBreadcrumbSchema) }}
       />
       <Header />
       <FadeIn delay={0.1} className="w-full flex-1 flex flex-col">
